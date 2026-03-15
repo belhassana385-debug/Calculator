@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+    <h1>Calculator</h1>
+    <div class="containerr">
+        <input id="input" type="text" readonly>
+        <button class="btnd" onclick="AddNum(`(`)">(</button>
+        <button class="btnd" onclick="AddNum(`)`)">)</button>
+        <button id="reset" onclick="AddReset()">C</button>
+        <button id="del" onclick="AddDel()">DEL</button><br>
+        <button class="btn" onclick="AddNum('7')">7</button>
+        <button class="btn" onclick="AddNum('8')">8</button>
+        <button class="btn" onclick="AddNum('9')">9</button>
+        <button class="op" onclick="AddOP('/')">/</button>
+        <button class="btn" onclick="AddNum('4')">4</button>
+        <button class="btn" onclick="AddNum('5')">5</button>
+        <button class="btn" onclick="AddNum('6')">6</button>
+        <button class="op" onclick="AddOP('*')">*</button><br>
+        <button class="btn" onclick="AddNum('1')">1</button>
+        <button class="btn" onclick="AddNum('2')">2</button>
+        <button class="btn" onclick="AddNum('3')">3</button>
+        <button class="op" onclick="AddOP('-')">-</button><br>
+        <button class="btn" onclick="AddNum('0')">0</button>
+        <button class="btn" onclick="AddNum('.')">.</button>
+        <button id="eql" onclick="AddEql()">=</button>
+        <button class="op" onclick="AddOP('+')">+</button>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html> 
